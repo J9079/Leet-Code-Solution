@@ -1,15 +1,14 @@
 class Solution:
-    def maxProfit(self, prices: List[int]) -> int:
+    def maxProfit(self, prices: list[int]) -> int:
         i=0
-        j=i+1
-        max_profits=0
-        while i<len(prices) and j<len(prices):
-          if prices[i]>prices[j]:
-            prices[i]=prices[j]
-            j+=1
-            continue
+        k=1
+        j=len(prices)
+        maxProfit=0
+        while k<j:
+          if prices[i]<prices[k]:
+            profit=prices[k]-prices[i]
+            maxProfit=max(profit,maxProfit)
           else:
-            profit=prices[j]-prices[i]
-            max_profits=max(profit,max_profits)
-            j+=1
-        return max_profits        
+            i=k
+          k+=1  
+        return maxProfit        
