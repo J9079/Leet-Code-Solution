@@ -1,4 +1,5 @@
 class Solution:
-    import math
     def myPow(self, x: float, n: int) -> float:
-        return math.pow(x,n)
+        if n==0:
+          return 1
+        return x*pow(x,n-1)        
