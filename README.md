@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/J9079/Leet-Code-Solution/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/J9079/Leet-Code-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/J9079/Leet-Code-Solution/tree/master/0485-max-consecutive-ones) |
+| [0525-contiguous-array](https://github.com/J9079/Leet-Code-Solution/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/J9079/Leet-Code-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/J9079/Leet-Code-Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/J9079/Leet-Code-Solution/tree/master/0867-transpose-matrix) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/J9079/Leet-Code-Solution/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/J9079/Leet-Code-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/J9079/Leet-Code-Solution/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Hash Table
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/J9079/Leet-Code-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/J9079/Leet-Code-Solution/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/J9079/Leet-Code-Solution/tree/master/0349-intersection-of-two-arrays) |
+| [0525-contiguous-array](https://github.com/J9079/Leet-Code-Solution/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/J9079/Leet-Code-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/J9079/Leet-Code-Solution/tree/master/0771-jewels-and-stones) |
 ## Matrix
