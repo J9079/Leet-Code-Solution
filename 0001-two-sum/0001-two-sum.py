@@ -1,9 +1,10 @@
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
-        result={}
-        for index,num in enumerate(nums):
-          valid=target-num
-          if valid in result:
-            return [result[valid],index]
-          result[num]=index
-        return 
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        res={}
+        for i in range(len(nums)):
+          current_num=nums[i]
+          is_in=target-current_num
+          if is_in in res:
+            return [res[is_in],i]
+          res[current_num] = i
+        return []          
