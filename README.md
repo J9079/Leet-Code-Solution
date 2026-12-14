@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/J9079/Leet-Code-Solution/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/J9079/Leet-Code-Solution/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/J9079/Leet-Code-Solution/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/J9079/Leet-Code-Solution/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/J9079/Leet-Code-Solution/tree/master/0392-is-subsequence) |
 | [0771-jewels-and-stones](https://github.com/J9079/Leet-Code-Solution/tree/master/0771-jewels-and-stones) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/J9079/Leet-Code-Solution/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/J9079/Leet-Code-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/J9079/Leet-Code-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/J9079/Leet-Code-Solution/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/J9079/Leet-Code-Solution/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/J9079/Leet-Code-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0525-contiguous-array](https://github.com/J9079/Leet-Code-Solution/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/J9079/Leet-Code-Solution/tree/master/0560-subarray-sum-equals-k) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/J9079/Leet-Code-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/J9079/Leet-Code-Solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/J9079/Leet-Code-Solution/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/J9079/Leet-Code-Solution/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/J9079/Leet-Code-Solution/tree/master/0349-intersection-of-two-arrays) |
 ## Counting
 |  |
